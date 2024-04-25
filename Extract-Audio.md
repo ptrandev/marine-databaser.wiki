@@ -18,7 +18,7 @@ To add a bulk amount of files to the extract audio page, you can use the checkbo
 
 If you want to add files from the Extract Audio page instead, use the "Add Files" button. After clicking this button, you can select multiple files to the queue.
 
-# Removing Files
+# Dequeue Files From Extraction
 
 Click the "Trash" icon next to the file to remove it from the queue.
 
