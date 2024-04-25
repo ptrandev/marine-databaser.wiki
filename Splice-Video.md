@@ -6,6 +6,10 @@ The page features a graphical interface for creating splice regions. The video i
 
 # Add Video to Splice Video
 
+## Via Files Page
+
+## Via Select Video Button
+
 # Navigate Through Video
 
 # Manage Splice Regions
