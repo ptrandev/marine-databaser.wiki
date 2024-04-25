@@ -46,3 +46,7 @@ If the resulting audio is extracted to a directory that is tracked by Marine Dat
 <img width="1840" alt="Screenshot 2024-04-25 at 12 18 32 AM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/634e4604-7063-43cf-aa32-4dbc88a2075a">
 
 <img width="1840" alt="Screenshot 2024-04-25 at 12 18 42 AM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/d2407743-40a9-43a9-b6d2-3ba9772011b9">
+
+Upon clicking the "Extract Audio" button, the audio will be extracted and a confirmation toast will be shown once all files have been successfully extracted.
+
+<img width="1840" alt="image" src="https://github.com/ptrandev/marine-databaser/assets/15660380/b95860c9-a29c-4c04-9876-e3fa81bfa4c8">
