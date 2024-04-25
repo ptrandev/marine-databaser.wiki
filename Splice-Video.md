@@ -4,7 +4,7 @@ Why use this over a video editor like iMovie? You can view the audio waveform, s
 
 The page features a graphical interface for creating splice regions. The video is represented on the left side while the audio waveform and spectrogram are represented on the left side.
 
-# Add Video to Splice
+# Add Video to Splice Video
 
 # Navigate Through Video
 
