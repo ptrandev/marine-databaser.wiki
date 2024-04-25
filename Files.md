@@ -5,13 +5,15 @@ The "Files" page is where you can search through all the files tracked by the da
 # File Search
 
 There are 5 properties that can be filtered through using the program:
-1. File Name, Path, Notes: Using the search bar, you can find files by searching for matching file name, path, or notes.
+1. File Name, Path, Notes: Using the search bar, you can find files by searching for matching file name, path, or notes. If there is a matching note, it will be displayed and highlighted in teal as shown below.
 2. Directories: You can narrow your search by only searching certain directories.
 3. Tags: You can constrain your search so that files must contain certain tags to show up in the search results.
 4. File Types: You can search for specific types of files (video, image, etc).
 5. File Parents: Allows you to narrow down by files that are products of certain original files. File parents and children are generated from the Extract Audio and Splice Video features.
 
 Using the "Clear Filters" button will reset the Directories, Tags, File Types, and File Parents filters.
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 17 58 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/dea341a9-6783-498f-a64e-37cfcdec9034">
 
 # File Table
 
@@ -23,15 +25,23 @@ Each row represents a file. The checkbox allows you to select the file for bulk 
 
 <img width="1840" alt="Screenshot 2024-04-24 at 11 07 52 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/5460b4dd-f77e-4789-b6c6-de0be2cb50e1">
 
-## Adding File Notes
+## Manage File Notes
 
 File notes are used as a personal notebook. This allows you to write down in-depth, important information about a file and use the search bar to find it later.
 
-## Add/Delete File Tags
+You can manage file notes by clicking on the "Notes" icon. This reveals the "Notes" interface. Here, you can add, modify, and delete notes.
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 15 01 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/251c79bd-e644-4afd-8d7c-01e0f22f7218">
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 15 35 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/701f5c27-cfbc-4e7c-afbf-62e801c9be64">
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 15 54 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/5ccc3028-9a21-4d44-af94-3a02e51beaa9">
+
+## Manage File Tags
 
 File tags are used to quickly identify what a file contains. Think of this like the genre, year, etc. tags present in a database library.
 
-You can add a file tag using the "Tag" icon next to each folder. This reveals the "Tag" interface. Here, you'll be able to add and remove tags. Once you're done, exit the interface and the tags will be added to the file.
+You can manage file tags by clicking on the "Tag" icon. This reveals the "Tags" interface. Here, you'll be able to add and remove tags. Once you're done, exit the interface and the tags will be added to the file.
 
 <img width="1840" alt="Screenshot 2024-04-24 at 11 01 18 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/b878db23-7c2b-4e94-a799-f78e1bd5beec">
 
@@ -48,6 +58,8 @@ If you want to modify the tags of multiple files at once, you can select the fil
 ## Splice Video Button
 
 If the program has identified the file as a video, you will have the option of sending the video to the "Splice Video" page to be spliced. If there is already a splice video project, it will ask you before overriding it. This button is greyed out for files that the program has identified as not a video.
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 17 06 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/395699f9-e64d-41ea-997a-2555d171ca35">
 
 ## Kebab Menu
 
