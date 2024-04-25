@@ -25,6 +25,14 @@ Each row represents a file. The checkbox allows you to select the file for bulk 
 
 <img width="1840" alt="Screenshot 2024-04-24 at 11 07 52 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/5460b4dd-f77e-4789-b6c6-de0be2cb50e1">
 
+## Send to Extract Audio
+
+To add a bulk amount of files to the extract audio page, you can use the checkboxes to select the files you want to add. Then, click on the  the "Audio File" icon to send them to the page. After clicking on the icon, you will be directed to the extract audio page, where your selected files have been added.
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 26 23 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/d03d25e7-a68d-4457-befa-9c7534c0a80e">
+
+<img width="1840" alt="Screenshot 2024-04-24 at 11 28 10 PM" src="https://github.com/ptrandev/marine-databaser/assets/15660380/2edf9d43-0430-49e8-8c63-50cfc62cc901">
+
 ## Manage File Notes
 
 File notes are used as a personal notebook. This allows you to write down in-depth, important information about a file and use the search bar to find it later.
